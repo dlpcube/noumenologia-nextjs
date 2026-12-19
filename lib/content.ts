@@ -17,7 +17,7 @@ export interface PostMeta {
   date: string;
   summary: string;
   type: string;
-  topoics: string[];
+  topics: string[];
   series?: string;
   order?: number;
   draft: boolean;
