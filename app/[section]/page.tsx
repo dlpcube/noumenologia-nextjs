@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getPostsBySection, SECTIONS, type Section } from "@/lib/content";
+import Subscribe from "@/components/Subscribe";
 
 export const dynamicParams = false;
 
