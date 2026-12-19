@@ -53,7 +53,7 @@ export default async function PostPage({
   if (!post) notFound();
 
   return (
-    <article className="prose prose-lg prose-neutral mx-auto max-w-prose px-4 py-12 dark:prose-inver">
+    <article className="prose prose-lg prose-neutral mx-auto max-w-prose px-4 py-12 dark:prose-invert">
       <h1>{post.title}</h1>
       <MDXRemote
         source={post.content}

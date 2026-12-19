@@ -19,7 +19,7 @@ export default async function SectionPage({
   const posts = getPostsBySection(section as Section);
 
   return (
-    <main className="prose mx-auto px-4 py-12">
+    <main className="prose mx-auto px-4 py-12 dark:prose-invert">
       <h1 className="capitalize">{section}</h1>
       <ul>
         {posts.map((post) => (

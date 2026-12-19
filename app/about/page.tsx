@@ -2,7 +2,7 @@ export const metadata = { title: "About" };
 
 export default function About() {
   return (
-    <main className="prose prose-lg mx-auto w-full max-w-prose px-4 py-12">
+    <main className="prose prose-lg mx-auto w-full max-w-prose px-4 py-12 dark:prose-invert">
       <h1>About</h1>
       <p>
         Hello everyone! This is a blog on philosophy and many of its

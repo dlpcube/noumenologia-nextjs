@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </header>
         {children}
 
-        <footer className="mx-auto max-w-3xl px-4 py-12 text-sm text-gray-500">
+        <footer className="mx-auto max-w-3xl px-4 py-12 text-sm text-gray-500 ">
           &copy; {new Date().getFullYear()} Noumenologia
         </footer>
         <Analytics />
