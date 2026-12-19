@@ -9,8 +9,15 @@ export default function Home() {
     <main className="prose mx-auto px-4 py-12">
       <h1>Noumenologia</h1>
       <p>
-        Rigorous guides, essays and problem write-ups in philosophy, logic and
-        mathematics.
+        Blog on philosophy and many of its derivatives, like logic and ethics.
+        There's a math section as well which will investigate several
+        mathematical ideas and problems.
+      </p>
+      <p>
+        What the name Noumenologia means. Noumenologia is greek and combines two
+        greek words: nooumenon, "that which is thought" and -logia, which is
+        Greek for "the study of." So "the study of the noumena (things that are
+        thought)."
       </p>
 
       <h2>Latest</h2>

@@ -15,6 +15,11 @@ export default function About() {
         Included also will be explanations on the theory behind several projects
         that I will be working on.
       </p>
+      <p>
+        I am a current undergraduate student who is joint majoring in
+        mathematics and computer science, but I'm also minoring in philosophy,
+        which I really enjoy.
+      </p>
     </main>
   );
 }
