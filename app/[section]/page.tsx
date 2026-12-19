@@ -28,6 +28,7 @@ export default async function SectionPage({
           </li>
         ))}
       </ul>
+      <Subscribe />
     </main>
   );
 }
