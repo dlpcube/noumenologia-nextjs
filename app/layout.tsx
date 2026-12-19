@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "katex/dist/katex.min.css";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             Noumenologia
           </Link>
           <nav className="flex gap-6">
+            <Link href="/about">About</Link>
             <Link href="/philosophy">Philosophy</Link>
             <Link href="/math">Math</Link>
           </nav>
@@ -41,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <footer className="mx-auto max-w-3xl px-4 py-12 text-sm text-gray-500">
           &copy; {new Date().getFullYear()} Noumenologia
         </footer>
+        <Analytics />
       </body>
     </html>
   );
