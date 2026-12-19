@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getPostsBySection, SECTIONS, type Section } from "@/lib/content";
 import Subscribe from "@/components/Subscribe";
 import { SERIES } from "@/lib/series";
+import type { Post } from "@/lib/content";
 
 export const dynamicParams = false;
 
